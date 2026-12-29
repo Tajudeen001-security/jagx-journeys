@@ -7,4 +7,5 @@
   <url><loc>/valuation</loc></url>
   <url><loc>/writer</loc></url>
   <url><loc>/military</loc></url>
+  <url><loc>https://futureleaders-jet.vercel.app/agents/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
